@@ -1,0 +1,3 @@
+Hello, this is a sample text file.
+We are testing file read and write functionality.
+Python is awesome I confess;;
